@@ -1,4 +1,4 @@
-If SoftMPU works with a game that's not on the list below, feel free to add it. Please include your username and any additional information (e.g. specific IRQ required).
+If SoftMPU works with a game that's not on the list below, feel free to add it. Please include your username and any additional information (e.g. specific IRQ required). If a game doesn't work, please raise an [issue](http://github.com/bjt42/softmpu/issues).
 
 ### Version 1.0
 
