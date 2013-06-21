@@ -3,4 +3,6 @@ If SoftMPU works with hardware not listed below, feel free to add it. Please inc
 ### Version 1.1
 
 * Sound Blaster 16 CT2940 (bjt)
-* Yamaha YMF718 (bjt) (Supports IRQ2/9)
+* Yamaha YMF718 (bjt) (1)
+
+1. Supports IRQ2/9
