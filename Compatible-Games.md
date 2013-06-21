@@ -2,10 +2,14 @@ If SoftMPU works with a game that's not on the list below, feel free to add it. 
 
 ### Version 1.1
 
-* Laser Squad (bjt)
-* Frederik Pohl's Gateway (bjt) (IRQ2/9 required)
+* Laser Squad (bjt) (1)
+* Frederik Pohl's Gateway (bjt) (1,2)
 * Wing Commander (bjt)
 * Wing Commander II (bjt)
-* Populous (bjt)
+* Populous (bjt) (3)
 * Super Space Invaders (bjt)
 * Ultima VI (bjt)
+
+1. Uses MPU interrupts
+2. Requires IRQ2/9
+3. Causes buffer overflow on Rev.0 MT-32. Use the /DELAYSYSEX option.
