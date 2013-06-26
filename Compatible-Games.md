@@ -1,4 +1,4 @@
-If SoftMPU works with a game that's not on the list below, feel free to add it. Please include your username and any additional information (e.g. specific IRQ required). If a game doesn't work, please raise an [issue](http://github.com/bjt42/softmpu/issues).
+If you find that SoftMPU works (or doesn't work) with a game that's not on the list below, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36023) and let me know!
 
 ### Version 1.1
 
