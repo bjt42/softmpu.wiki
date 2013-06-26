@@ -1,4 +1,4 @@
-If SoftMPU works with hardware not listed below, feel free to add it. Please include your username and any additional information.
+If you find that SoftMPU works (or doesn't work) with hardware that's not on the list below, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36023) and let me know!
 
 ### Version 1.1
 
