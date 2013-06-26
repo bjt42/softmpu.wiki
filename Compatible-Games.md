@@ -2,13 +2,17 @@ If SoftMPU works with a game that's not on the list below, feel free to add it. 
 
 ### Version 1.1
 
-* Laser Squad (bjt) (1)
+* Curse of Enchantia (bjt)
 * Frederik Pohl's Gateway (bjt) (1,2)
-* Wing Commander (bjt)
-* Wing Commander II (bjt)
+* Hired Guns (bjt)
+* Innocent Until Caught (bjt) (1,2)
+* Laser Squad (bjt) (1)
 * Populous (bjt) (3)
 * Super Space Invaders (bjt)
+* Thexder II (bjt)
 * Ultima VI (bjt)
+* Wing Commander (bjt)
+* Wing Commander II (bjt)
 
 1. Uses MPU interrupts
 2. Requires IRQ2/9
