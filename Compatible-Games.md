@@ -7,6 +7,7 @@ If SoftMPU works with a game that's not on the list below, feel free to add it. 
 * Hired Guns (bjt)
 * Innocent Until Caught (bjt) (1,2)
 * Laser Squad (bjt) (1)
+* Police Quest II ([robot1](http://www.dosforum.de/viewtopic.php?f=1&t=7581&start=45#p29746))
 * Populous (bjt) (3)
 * Super Space Invaders (bjt)
 * Thexder II (bjt)
