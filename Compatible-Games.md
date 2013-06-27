@@ -6,11 +6,12 @@ If you find that SoftMPU works (or doesn't work) with a game that's not on the l
 * Frederik Pohl's Gateway (1,2)
 * Hired Guns
 * Innocent Until Caught (1,2)
+* King's Quest I
 * Laser Squad (1)
 * Police Quest II
 * Populous (3)
+* Space Quest III
 * Super Space Invaders
-* Thexder II
 * Ultima VI
 * Wing Commander
 * Wing Commander II
