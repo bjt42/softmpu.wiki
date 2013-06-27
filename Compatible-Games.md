@@ -7,6 +7,7 @@ If you find that SoftMPU works (or doesn't work) with a game that's not on the l
 * Hired Guns
 * Innocent Until Caught (1,2)
 * King's Quest I
+* King's Quest IV
 * Laser Squad (1)
 * Police Quest II
 * Populous (3)
