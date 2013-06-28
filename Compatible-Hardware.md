@@ -2,6 +2,7 @@ If you find that SoftMPU works (or doesn't work) with hardware that's not on the
 
 ### Version 1.1
 
+* Bochs 2.6.1 SB16 Emulation (1)
 * Sound Blaster 16 CT2940
 * Yamaha YMF718 (1)
 
