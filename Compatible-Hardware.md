@@ -3,7 +3,9 @@ If you find that SoftMPU works (or doesn't work) with particular hardware, pleas
 ### Version 1.1
 
 * Bochs 2.6.1 SB16 emulation (1)
+* Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
+* Sound Blaster AWE32 CT3900
 * Yamaha YMF718 (1)
 
 1. Supports IRQ2/9
