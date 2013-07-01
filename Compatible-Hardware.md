@@ -2,6 +2,7 @@ If you find that SoftMPU works (or doesn't work) with particular hardware, pleas
 
 ### Version 1.1
 
+* Acer Magic S23 (Crystal CS4232)
 * Bochs 2.6.1 SB16 emulation (1)
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
