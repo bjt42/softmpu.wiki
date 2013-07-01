@@ -5,7 +5,9 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Codename: Iceman
 * Conquests of Camelot
 * Curse of Enchantia
+* Eric the Unready (1)
 * Frederik Pohl's Gateway (1,2)
+* Gateway II (1)
 * Hired Guns
 * Hoyle's Official Book of Games Volume I
 * Hoyle's Official Book of Games Volume II
@@ -20,6 +22,10 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Populous (3)
 * Quest for Glory I
 * Space Quest III
+* Spellcasting 101 (1)
+* Spellcasting 201 (1)
+* Spellcasting 301 (1)
+* Simon the Sorcerer
 * Super Space Invaders
 * The Colonel's Bequest
 * Ultima VI
