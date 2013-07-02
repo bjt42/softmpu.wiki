@@ -6,7 +6,7 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Conquests of Camelot
 * Curse of Enchantia
 * Eric the Unready (1)
-* Frederik Pohl's Gateway (1,2)
+* Frederik Pohl's Gateway (1)
 * Gateway II (1)
 * Hired Guns
 * Hoyle's Official Book of Games Volume I
