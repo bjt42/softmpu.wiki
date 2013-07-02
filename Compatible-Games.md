@@ -27,8 +27,10 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Spellcasting 301 (1)
 * Simon the Sorcerer
 * Super Space Invaders
+* Timequest (1)
 * The Colonel's Bequest
 * Ultima VI
+* Waxworks (1)
 * Wing Commander
 * Wing Commander II
 
