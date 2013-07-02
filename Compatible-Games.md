@@ -30,7 +30,7 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Timequest (1)
 * The Colonel's Bequest
 * Ultima VI
-* Waxworks (1)
+* Waxworks
 * Wing Commander
 * Wing Commander II
 
