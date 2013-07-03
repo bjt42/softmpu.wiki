@@ -1,4 +1,4 @@
-If you find that SoftMPU works (or doesn't work) with a particular game, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
+If you find that SoftMPU works (or doesn't work) with a game that requires "intelligent mode", please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
 
 ### Version 1.1
 
