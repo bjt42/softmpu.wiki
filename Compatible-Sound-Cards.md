@@ -1,4 +1,4 @@
-If you find that SoftMPU works (or doesn't work) with particular hardware, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
+If you find that SoftMPU works (or doesn't work) with a particular sound card, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
 
 ### Version 1.1
 
