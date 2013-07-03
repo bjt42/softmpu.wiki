@@ -25,6 +25,7 @@ If you find that SoftMPU works (or doesn't work) with a particular game, please 
 * Spellcasting 101 (1)
 * Spellcasting 201 (1)
 * Spellcasting 301 (1)
+* Silpheed
 * Simon the Sorcerer
 * Super Space Invaders
 * Timequest (1)
