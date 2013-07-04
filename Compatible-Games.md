@@ -3,9 +3,13 @@ If you find that SoftMPU works (or doesn't work) with a game that requires "inte
 ### Version 1.1
 
 * Codename: Iceman
+* Companions of Xanth (1)
 * Conquests of Camelot
 * Curse of Enchantia
+* David Wolf (1,2)
+* Elvira II
 * Eric the Unready (1)
+* Ecargxus (1,2)
 * Frederik Pohl's Gateway (1)
 * Gateway II (1)
 * Hired Guns
@@ -15,12 +19,15 @@ If you find that SoftMPU works (or doesn't work) with a game that requires "inte
 * King's Quest I
 * King's Quest IV
 * Laser Squad (1)
+* LineWars II
 * Leisure Suit Larry 2
 * Leisure Suit Larry 3
 * Mixed Up Mother Goose
 * Police Quest II
 * Populous (3)
+* Princess Maker 2 (1,2)
 * Quest for Glory I
+* Sabre Team (1)
 * Space Quest III
 * Spellcasting 101 (1)
 * Spellcasting 201 (1)
