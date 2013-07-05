@@ -28,6 +28,7 @@ If you find that SoftMPU works (or doesn't work) with a game that requires "inte
 * Princess Maker 2 (1,2)
 * Quest for Glory I
 * Sabre Team (1)
+* Sensible Soccer
 * Space Quest III
 * Spellcasting 101 (1)
 * Spellcasting 201 (1)
