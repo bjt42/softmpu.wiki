@@ -2,7 +2,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.1
 
-**Supported Games (47)**
+**Supported Games (48)**
 
 * Codename: Iceman
 * Companions of Xanth (1)
@@ -51,6 +51,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Waxworks
 * Wing Commander
 * Wing Commander II
+* Wonderland
 
 **Unsupported Games (1)**
 
