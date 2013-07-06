@@ -1,16 +1,21 @@
-If you find that SoftMPU works (or doesn't work) with a game that requires "intelligent mode", please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
+If you find a game that requires intelligent mode and isn't listed below, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
 
 ### Version 1.1
+
+**Supported Games (47)**
 
 * Codename: Iceman
 * Companions of Xanth (1)
 * Conquests of Camelot
+* Cruise for a Corpse
 * Curse of Enchantia
 * David Wolf (1,2)
 * Elvira II
 * Eric the Unready (1)
 * Ecargxus (1,2)
+* Flashback
 * Frederik Pohl's Gateway (1)
+* Future Wars
 * Gateway II (1)
 * Hired Guns
 * Hoyle's Official Book of Games Volume I
@@ -23,12 +28,15 @@ If you find that SoftMPU works (or doesn't work) with a game that requires "inte
 * Leisure Suit Larry 2
 * Leisure Suit Larry 3
 * Mixed Up Mother Goose
+* Operation Stealth
 * Police Quest II
 * Populous (3)
 * Princess Maker 2 (1,2)
 * Quest for Glory I
 * Sabre Team (1)
 * Sensible Soccer
+* Shadoworlds (1)
+* Sorcerian
 * Space Quest III
 * Spellcasting 101 (1)
 * Spellcasting 201 (1)
@@ -36,12 +44,17 @@ If you find that SoftMPU works (or doesn't work) with a game that requires "inte
 * Silpheed
 * Simon the Sorcerer
 * Super Space Invaders
+* Superhero League of Hoboken (1)
 * Timequest (1)
 * The Colonel's Bequest
 * Ultima VI
 * Waxworks
 * Wing Commander
 * Wing Commander II
+
+**Unsupported Games (1)**
+
+* It Came From The Desert (1,2)
 
 1. Uses MPU interrupts
 2. Requires IRQ2/9
