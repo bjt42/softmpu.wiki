@@ -12,7 +12,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * David Wolf (1,2)
 * Elvira II
 * Eric the Unready (1)
-* Ecargxus (1,2)
+* Ecargxus (1)
 * Flashback
 * Frederik Pohl's Gateway (1)
 * Future Wars
