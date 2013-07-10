@@ -19,4 +19,4 @@ The list below isn't exhaustive - most Sound Blaster compatible ISA sound cards 
 
 * Yamaha YMF724
 
-1. Supports IRQ2/9
+1. Supports IRQ 2/9
