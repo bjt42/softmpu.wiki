@@ -1,8 +1,8 @@
 If you find a game that requires intelligent mode and isn't listed below, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know!
 
-### Version 1.2
+### Version 1.3
 
-**Supported Games (48)**
+**Supported Games (49)**
 
 * Codename: Iceman
 * Companions of Xanth (1)
@@ -21,6 +21,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Hoyle's Official Book of Games Volume I
 * Hoyle's Official Book of Games Volume II
 * Innocent Until Caught (1,2)
+* It Came From The Desert (1,2)
 * King's Quest I
 * King's Quest IV
 * Laser Squad (1)
@@ -53,10 +54,6 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Wing Commander II
 * Wonderland (1,2)
 
-**Unsupported Games (1)**
-
-* It Came From The Desert (1,2)
-
 1. Uses MPU interrupts
-2. Requires IRQ2/9
+2. Requires IRQ 2/9
 3. Causes buffer overflow on Rev.0 MT-32. Use the `/DELAYSYSEX` option.
