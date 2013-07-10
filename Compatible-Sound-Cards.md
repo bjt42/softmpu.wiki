@@ -1,4 +1,4 @@
-The list below isn't exhaustive - most Sound Blaster compatible ISA sound cards with an MPU-401 interface should work. If you've tried SoftMPU with a sound card that isn't listed below, please post [here](http://vogons.zetafleet.com/viewtopic.php?t=36118) and let me know how you got on!
+The list below isn't exhaustive - most Sound Blaster compatible ISA sound cards with an MPU-401 interface should work. If you've tried SoftMPU with a sound card that isn't listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
 ### Version 1.3
 
