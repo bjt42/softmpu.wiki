@@ -51,7 +51,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Waxworks
 * Wing Commander
 * Wing Commander II
-* Wonderland
+* Wonderland (1,2)
 
 **Unsupported Games (1)**
 
