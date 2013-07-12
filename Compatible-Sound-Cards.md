@@ -17,8 +17,4 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Sound Blaster AWE64 Gold CT4390 (1)
 * Yamaha YMF718 (1)
 
-**Unsupported Sound Cards (1)**
-
-* Yamaha YMF724
-
 1. Supports IRQ 2/9
