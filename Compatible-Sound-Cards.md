@@ -1,4 +1,5 @@
-The list below isn't exhaustive - most Sound Blaster compatible ISA sound cards with an MPU-401 interface should work. If you've tried SoftMPU with a sound card that isn't listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
+The list below isn't exhaustive - most Sound Blaster compatible sound cards with an MPU-401 interface
+should work. If you've tried SoftMPU with a sound card that isn't listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
 ### Version 1.3
 
@@ -8,6 +9,7 @@ The list below isn't exhaustive - most Sound Blaster compatible ISA sound cards 
 * Aztech AZT2316A
 * Aztech AZT2316R
 * Bochs 2.6.1 SB16 emulation (1)
+* Diamond Sonic Impact S70 (ESS ES1968S)
 * OPTi 82C924
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
