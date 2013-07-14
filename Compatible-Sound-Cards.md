@@ -12,7 +12,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Diamond Sonic Impact S70 (ESS ES1968S)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
 * OPTi 82C924
-* Sound Blasert 16 CT1740
+* Sound Blaster 16 CT1740
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
 * Sound Blaster AWE32 CT3900
