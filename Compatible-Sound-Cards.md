@@ -3,18 +3,21 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.3
 
-**Supported Sound Cards (11)**
+**Supported Sound Cards (14)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Aztech AZT2316A
 * Aztech AZT2316R
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 (ESS ES1968S)
+* Guillemot Maxi Sound 64 (Crystal CS4236)
 * OPTi 82C924
+* Sound Blasert 16 CT1740
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
 * Sound Blaster AWE32 CT3900
 * Sound Blaster AWE64 Gold CT4390 (1)
+* Terratec EWS64XL (Crystal CS4236)
 * Yamaha YMF718 (1)
 
 1. Supports IRQ 2/9
