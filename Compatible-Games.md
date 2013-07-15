@@ -2,8 +2,9 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.3
 
-**Supported Games (50)**
+**Supported Games (51)**
 
+* A-Train
 * Codename: Iceman
 * Companions of Xanth (1)
 * Conquests of Camelot
