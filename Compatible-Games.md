@@ -28,6 +28,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * LineWars II
 * Leisure Suit Larry 2
 * Leisure Suit Larry 3
+* Might and Magic III
 * Mixed Up Mother Goose
 * Operation Stealth
 * Police Quest II
