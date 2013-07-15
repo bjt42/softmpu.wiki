@@ -2,7 +2,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.3
 
-**Supported Games (49)**
+**Supported Games (50)**
 
 * Codename: Iceman
 * Companions of Xanth (1)
