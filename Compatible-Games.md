@@ -4,7 +4,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 **Supported Games (52)**
 
-* A-10 Tank Killer
+* A-10 Tank Killer (1,2)
 * A-Train
 * Codename: Iceman
 * Companions of Xanth (1)
