@@ -10,7 +10,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Companions of Xanth (1)
 * Conquests of Camelot
 * Cruise for a Corpse
-* Curse of Enchantia
+* Curse of Enchantia (1)
 * David Wolf (1,2)
 * Elvira II
 * Eric the Unready (1)
