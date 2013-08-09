@@ -2,7 +2,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.5
 
-**Supported Games (52)**
+**Supported Games (53)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -56,6 +56,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Wing Commander
 * Wing Commander II
 * Wonderland (1,2)
+* Zeliard
 
 1. Uses MPU interrupts
 2. Requires IRQ 2/9
