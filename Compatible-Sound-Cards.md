@@ -6,7 +6,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 **Supported Sound Cards (16)**
 
 * Acer Magic S23 (Crystal CS4232)
-* Avance Logic ALS120
+* Avance Logic ALS120 (1)
 * Aztech AZT2316A
 * Aztech AZT2316R
 * Bochs 2.6.1 SB16 emulation (1)
