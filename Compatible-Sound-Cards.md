@@ -23,4 +23,4 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Yamaha YMF718 (1)
 
 1. Supports IRQ 2/9
-2. Requires a Sound Blaster compatible sound card
+2. Requires Sound Blaster compatible sound card
