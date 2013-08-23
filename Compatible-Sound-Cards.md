@@ -3,7 +3,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.5
 
-**Supported Sound Cards (15)**
+**Supported Sound Cards (16)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Avance Logic ALS120
@@ -12,7 +12,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 (ESS ES1968S)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
-* MIDIMAN MM-401 (1)
+* MIDIMAN MM-401 (1,2)
 * OPTi 82C924
 * Sound Blaster 16 CT1740
 * Sound Blaster 16 CT2230
@@ -23,3 +23,4 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Yamaha YMF718 (1)
 
 1. Supports IRQ 2/9
+2. Requires a second SB-compatible sound card
