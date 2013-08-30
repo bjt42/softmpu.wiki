@@ -12,6 +12,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 (ESS ES1968S)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
+* Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
 * OPTi 82C924
 * Sound Blaster 16 CT1740
