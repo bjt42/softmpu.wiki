@@ -3,7 +3,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.6
 
-**Supported Sound Cards (16)**
+**Supported Sound Cards (17)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Avance Logic ALS120 (1)
