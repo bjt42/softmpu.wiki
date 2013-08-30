@@ -1,7 +1,7 @@
 The list below isn't exhaustive - most Sound Blaster compatible sound cards with an MPU-401 interface
 should work. If you've tried SoftMPU with a sound card not listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
-### Version 1.5
+### Version 1.6
 
 **Supported Sound Cards (16)**
 
