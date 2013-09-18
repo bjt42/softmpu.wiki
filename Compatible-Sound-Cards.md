@@ -3,7 +3,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.6
 
-**Supported Sound Cards (17)**
+**Supported Sound Cards (18)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Avance Logic ALS120 (1)
@@ -19,6 +19,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
 * Sound Blaster AWE32 CT3900
+* Sound Blaster AWE64 CT4380
 * Sound Blaster AWE64 Gold CT4390 (1)
 * Terratec EWS64XL (Crystal CS4236)
 * Yamaha YMF718 (1)
