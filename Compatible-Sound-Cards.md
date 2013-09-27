@@ -3,9 +3,10 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.6
 
-**Supported Sound Cards (18)**
+**Supported Sound Cards (19)**
 
 * Acer Magic S23 (Crystal CS4232)
+* Audio Excel AV310 (C-Media CMI8330)
 * Avance Logic ALS120 (1)
 * Aztech AZT2316A
 * Aztech AZT2316R
