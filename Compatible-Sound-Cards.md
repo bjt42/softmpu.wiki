@@ -3,7 +3,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 ### Version 1.6
 
-**Supported Sound Cards (19)**
+**Supported Sound Cards (20)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -16,6 +16,7 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
 * OPTi 82C924
+* Roland RAP-10 (2)
 * Sound Blaster 16 CT1740
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
