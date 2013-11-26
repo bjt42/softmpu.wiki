@@ -2,7 +2,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.6
 
-**Supported Games (54)**
+**Supported Games (55)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -26,7 +26,8 @@ If you find a game that requires intelligent mode and isn't listed below, please
 * Innocent Until Caught (1,2)
 * It Came From The Desert (1,2)
 * King's Quest I
-* King's Quest IV
+* King's Quest II
+* Lakers vs Celtics
 * Laser Squad (1)
 * LineWars II
 * Leisure Suit Larry 2
