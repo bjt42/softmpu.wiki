@@ -1,9 +1,9 @@
 The list below isn't exhaustive - most Sound Blaster compatible sound cards with an MPU-401 interface
 should work. If you've tried SoftMPU with a sound card not listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
-### Version 1.6
+### Version 1.7
 
-**Supported Sound Cards (22)**
+**Supported Sound Cards (23)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -24,9 +24,11 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 * Sound Blaster AWE32 CT3900
 * Sound Blaster AWE64 CT4380
 * Sound Blaster AWE64 Gold CT4390 (1)
+* Sound Blaster Pro 2 CT1600 (3)
 * Terratec EWS64XL (Crystal CS4236)
 * Yamaha YMF718 (1)
 * Yamaha YMF724F PCI (1)
 
 1. Supports IRQ 2/9
 2. Requires additional Sound Blaster compatible sound card
+3. Use SB-MIDI mode with this sound card
