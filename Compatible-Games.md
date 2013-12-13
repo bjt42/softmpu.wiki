@@ -2,7 +2,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 ### Version 1.7
 
-Games that use MPU interrupts are not currently supported in SB-MIDI mode.
+MPU interrupts are not currently supported in SB-MIDI mode.
 
 **Supported Games (55)**
 
