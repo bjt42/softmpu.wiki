@@ -31,4 +31,4 @@ should work. If you've tried SoftMPU with a sound card not listed below, please 
 
 1. Supports IRQ 2/9
 2. Requires additional Sound Blaster compatible sound card
-3. Use SB-MIDI mode with this sound card
+3. Requires SB-MIDI mode
