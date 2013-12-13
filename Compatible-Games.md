@@ -64,4 +64,4 @@ Games that use MPU interrupts are not currently supported in SB-MIDI mode.
 
 1. Uses MPU interrupts
 2. Requires IRQ 2/9
-3. Causes buffer overflow on Rev.0 MT-32. Use the `/DELAYSYSEX` option.
+3. Causes buffer overflow on Rev.0 MT-32. Use the `/DELAYSYSEX` option
