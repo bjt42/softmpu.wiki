@@ -2,13 +2,12 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.7
 
-**Supported Sound Cards (24)**
+**Supported Sound Cards (23)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
 * Avance Logic ALS120 (1)
-* Aztech AZT2316A
-* Aztech AZT2316R
+* Aztech AZT2316A/R
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 PCI (ESS ES1968S)
 * ESS Maestro-1 PCI (ESS ES1948S)
