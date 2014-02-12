@@ -21,7 +21,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Flashback
 * Frederik Pohl's Gateway (1)
 * Future Wars
-* Gateway II (1)
+* Gateway 2: Homeworld (1)
 * Hired Guns
 * Hoyle's Official Book of Games Volume I
 * Hoyle's Official Book of Games Volume II
