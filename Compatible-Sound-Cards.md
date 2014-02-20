@@ -1,8 +1,8 @@
 The list below isn't exhaustive - most Sound Blaster compatible sound cards should work. If you've tried SoftMPU with a sound card not listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
-### Version 1.7
+### Version 1.8
 
-**Supported Sound Cards (26)**
+**Supported Sound Cards (28)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -10,11 +10,13 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Aztech AZT2316A/R
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 PCI (ESS ES1968S)
+* ESS ES1868 Audiodrive
 * ESS Maestro-1 PCI (ESS ES1948S)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
 * Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
 * OPTi 82C924
+* Roland MPU-IPC-T (1,2)
 * Roland RAP-10 (2)
 * Sound Blaster 1.5 CT1320 (3)
 * Sound Blaster 16 CT1740
