@@ -1,6 +1,6 @@
 If you find a game that requires intelligent mode and isn't listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know!
 
-### Version 1.7
+### Version 1.8
 
 MPU interrupts are not currently supported in SB-MIDI mode.
 
