@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.8
 
-**Supported Sound Cards (28)**
+**Supported Sound Cards (30)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -15,7 +15,9 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Guillemot Maxi Sound 64 (Crystal CS4236)
 * Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
+* Music Quest MQX-32 (1,2)
 * OPTi 82C924
+* Roland MPU-401AT (1,2)
 * Roland MPU-IPC-T (1,2)
 * Roland RAP-10 (2)
 * Sound Blaster 1.5 CT1320 (3)
