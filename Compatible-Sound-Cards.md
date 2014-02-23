@@ -15,7 +15,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Guillemot Maxi Sound 64 (Crystal CS4236)
 * Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
-* Music Quest MQX-32 (1,2)
+* Music Quest PC MIDI Card IH9MQ9 (1,2)
 * OPTi 82C924
 * Roland MPU-401AT (1,2)
 * Roland MPU-IPC-T (1,2)
