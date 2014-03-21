@@ -4,7 +4,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 MPU interrupts are not currently supported in SB-MIDI mode.
 
-**Supported Games (55)**
+**Supported Games (56)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -26,7 +26,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Hoyle's Official Book of Games Volume I
 * Hoyle's Official Book of Games Volume II
 * Innocent Until Caught (1,2)
-* It Came From The Desert (1,2)
+* It Came from the Desert (1,2)
 * King's Quest I
 * King's Quest II
 * Lakers vs Celtics
@@ -44,6 +44,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Sabre Team (1)
 * Sensible Soccer
 * Shadoworlds (1)
+* Ski or Die
 * Sorcerian
 * Space Quest III
 * Spellcasting 101 (1)
