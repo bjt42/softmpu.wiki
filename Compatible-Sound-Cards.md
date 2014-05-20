@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.8
 
-**Supported Sound Cards (30)**
+**Supported Sound Cards (32)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -17,6 +17,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * MIDIMAN MM-401 (1,2)
 * Music Quest PC MIDI Card IH9MQ9 (1,2)
 * OPTi 82C924
+* Media Vision Pro Audio Spectrum 16 (1)
 * Roland MPU-401AT (1,2)
 * Roland MPU-IPC-T (1,2)
 * Roland RAP-10 (2)
@@ -34,6 +35,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Terratec TT1816 (Analog Devices AD1816A) (1)
 * Yamaha YMF718 (1)
 * Yamaha YMF724F PCI (1)
+* Yamaha YMF754 PCI (1)
 
 1. Supports IRQ 2/9
 2. Requires additional Sound Blaster compatible sound card
