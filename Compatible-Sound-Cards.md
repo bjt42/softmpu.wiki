@@ -1,6 +1,6 @@
 The list below isn't exhaustive - most Sound Blaster compatible sound cards should work. If you've tried SoftMPU with a sound card not listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know how you got on!
 
-### Version 1.8
+### Version 1.9
 
 **Supported Sound Cards (33)**
 
