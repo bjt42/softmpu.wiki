@@ -10,7 +10,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Aztech AZT2316A/R
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 PCI (ESS ES1968S)
-* ESS ES1688F Audiodrive
+* ESS ES1688F Audiodrive (1)
 * ESS ES1868 Audiodrive
 * ESS ES1888 Audiodrive (1)
 * ESS Maestro-1 PCI (ESS ES1948S)
