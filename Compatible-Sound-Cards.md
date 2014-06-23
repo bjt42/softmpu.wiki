@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (33)**
+**Supported Sound Cards (36)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -10,6 +10,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Aztech AZT2316A/R
 * Bochs 2.6.1 SB16 emulation (1)
 * Diamond Sonic Impact S70 PCI (ESS ES1968S)
+* ESS ES1688F Audiodrive
 * ESS ES1868 Audiodrive
 * ESS ES1888 Audiodrive (1)
 * ESS Maestro-1 PCI (ESS ES1948S)
@@ -35,7 +36,9 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Terratec EWS64XL (Crystal CS4236)
 * Terratec TT1816 (Analog Devices AD1816A) (1)
 * Yamaha YMF718 (1)
+* Yamaha YMF719 (1)
 * Yamaha YMF724F PCI (1)
+* Yamaha YMF744 PCI (1)
 * Yamaha YMF754 PCI (1)
 
 1. Supports IRQ 2/9
