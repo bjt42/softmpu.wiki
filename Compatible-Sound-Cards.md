@@ -35,7 +35,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Sound Blaster Pro 2 CT1600 (3)
 * Terratec EWS64XL (Crystal CS4236)
 * Terratec TT1816 (Analog Devices AD1816A) (1)
-* Voyetra V4000 (1,2)
+* Voyetra V-4000 (1,2)
 * Yamaha YMF718 (1)
 * Yamaha YMF719 (1)
 * Yamaha YMF724F PCI (1)
