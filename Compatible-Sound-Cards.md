@@ -2,10 +2,11 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (37)**
+**Supported Sound Cards (38)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
+* Aureal Vortex AU8820 (1)
 * Avance Logic ALS120 (1)
 * Aztech AZT2316A/R
 * Bochs 2.6.1 SB16 emulation (1)
