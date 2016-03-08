@@ -4,7 +4,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 MPU interrupts are not currently supported in SB-MIDI mode.
 
-**Supported Games (56)**
+**Supported Games (57)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -44,6 +44,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Sabre Team (1)
 * Sensible Soccer
 * Shadoworlds (1)
+* SimAnt
 * Ski or Die
 * Sorcerian
 * Space Quest III
