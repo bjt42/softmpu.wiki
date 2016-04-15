@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (42)**
+**Supported Sound Cards (44)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -19,6 +19,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * ESS Maestro-1 PCI (ESS ES1948S)
 * ForteMedia FM801-AU PCI (1)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
+* Hoontech Soundtrack 97 Gold (Crystal CS4237B) (1)
 * Media Vision Pro Sonic 16 (MV Jazz 16) (1)
 * MIDIMAN MM-401 (1,2)
 * Music Quest PC MIDI Card IH9MQ9 (1,2)
@@ -40,6 +41,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Terratec EWS64XL (Crystal CS4236)
 * Terratec TT1816 (Analog Devices AD1816A) (1)
 * VIA VT1611A PCI (1)
+* VIA VT1612A PCI (1)
 * Voyetra V-4000 (1,2)
 * Yamaha YMF718 (1)
 * Yamaha YMF719 (1)
