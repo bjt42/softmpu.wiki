@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (44)**
+**Supported Sound Cards (46)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -16,7 +16,9 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * ESS ES1688F Audiodrive (1)
 * ESS ES1868 Audiodrive
 * ESS ES1888 Audiodrive (1)
-* ESS Maestro-1 PCI (ESS ES1948S)
+* ESS Solo-1 PCI (ES1938) (1)
+* ESS Maestro-1 PCI (ES1948S)
+* ESS Maestro-2 PCI (ES1968) (1)
 * ForteMedia FM801-AU PCI (1)
 * Guillemot Maxi Sound 64 (Crystal CS4236)
 * Hoontech Soundtrack 97 Gold (Crystal CS4237B) (1)
