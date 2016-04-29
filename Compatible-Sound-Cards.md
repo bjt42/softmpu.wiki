@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (46)**
+**Supported Sound Cards (47)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -34,6 +34,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Sound Blaster 16 CT1740
 * Sound Blaster 16 CT2230
 * Sound Blaster 16 CT2940
+* Sound Blaster 16 WavEffects CT4170 (1)
 * Sound Blaster AWE32 CT3900
 * Sound Blaster AWE64 CT4380
 * Sound Blaster AWE64 Gold CT4390 (1)
