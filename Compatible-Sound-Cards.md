@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (48)**
+**Supported Sound Cards (49)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -26,6 +26,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * MIDIMAN MM-401 (1,2)
 * Music Quest PC MIDI Card IH9MQ9 (1,2)
 * OPTi 82C924
+* Oksori WS32B-MEF II (Crystal CS4321A) (1)
 * PCem 10.1 SB16 emulation (1)
 * Media Vision Pro Audio Spectrum 16 (1)
 * Roland MPU-401AT (1,2)
