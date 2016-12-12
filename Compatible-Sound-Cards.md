@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.9
 
-**Supported Sound Cards (50)**
+**Supported Sound Cards (51)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -45,6 +45,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Sound Blaster Pro CT1330A (3)
 * Sound Blaster Pro 2 CT1600 (3)
 * Terratec EWS64XL (Crystal CS4236)
+* Terratec Maestro 32/96
 * Terratec TT1816 (Analog Devices AD1816A) (1)
 * VIA VT1611A PCI (1)
 * VIA VT1612A PCI (1)
