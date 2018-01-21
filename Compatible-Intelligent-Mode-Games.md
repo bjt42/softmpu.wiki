@@ -1,10 +1,10 @@
 If you find a game that requires intelligent mode and isn't listed below, please post [here](http://www.vogons.org/viewtopic.php?t=36118) and let me know!
 
-### Version 1.9
+### Version 1.91
 
 MPU interrupts are not currently supported in SB-MIDI mode.
 
-**Supported Games (57)**
+**Supported Games (58)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -39,6 +39,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Operation Stealth
 * Police Quest II
 * Populous (3)
+* Princess Maker (1,2)
 * Princess Maker 2 (1,2)
 * Quest for Glory I
 * Sabre Team (1)
