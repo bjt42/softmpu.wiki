@@ -2,7 +2,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 
 ### Version 1.91
 
-**Supported Sound Cards (52)**
+**Supported Sound Cards (55)**
 
 * Acer Magic S23 (Crystal CS4232)
 * Audio Excel AV310 (C-Media CMI8330)
@@ -16,6 +16,7 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Diamond Sonic Impact S70 PCI (ESS ES1968S)
 * ESS ES1688F Audiodrive (1)
 * ESS ES1868 Audiodrive
+* ESS ES1878 Audiodrive (1)
 * ESS ES1888 Audiodrive (1)
 * ESS Solo-1 PCI (ES1938) (1)
 * ESS Maestro-1 PCI (ES1948S)
@@ -35,7 +36,9 @@ The list below isn't exhaustive - most Sound Blaster compatible sound cards shou
 * Roland RAP-10 (2)
 * Sound Blaster 1.5 CT1320 (3)
 * Sound Blaster 16 CT1740
+* Sound Blaster 16 CT1750
 * Sound Blaster 16 CT2230
+* Sound Blaster 16 CT2290 (1)
 * Sound Blaster 16 CT2940
 * Sound Blaster 16 WavEffects CT4170 (1)
 * Sound Blaster Audigy 2 ZS (1)
