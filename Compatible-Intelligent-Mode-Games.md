@@ -31,6 +31,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * King's Quest II
 * Lakers vs Celtics
 * Laser Squad (1)
+* Legend
 * LineWars II
 * Leisure Suit Larry 2
 * Leisure Suit Larry 3
