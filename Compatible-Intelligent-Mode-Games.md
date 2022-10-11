@@ -4,7 +4,7 @@ If you find a game that requires intelligent mode and isn't listed below, please
 
 MPU interrupts are not currently supported in SB-MIDI mode.
 
-**Supported Games (59)**
+**Supported Games (60)**
 
 * A-10 Tank Killer (1,2)
 * A-Train
@@ -12,6 +12,7 @@ MPU interrupts are not currently supported in SB-MIDI mode.
 * Codename: Iceman
 * Companions of Xanth (1)
 * Conquests of Camelot
+* Corporation
 * Cruise for a Corpse
 * Curse of Enchantia (1)
 * David Wolf (1,2)
